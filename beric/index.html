@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monsignor Beric, Official Site</title>
+<meta name="claude:search" content="A parody vanity website for Monsignor Beric, an invented and spectacularly self-important churchman. It has a portrait with a self-installed halo, a timeline of his made-up life, a rivalry comparison table with a sketch of his rival that turns demonic on hover, his heavily expanded order of Mass, a list of rejected miracles, his crusade to ban kneeling on basketball courts after a gym Mass he organized himself, his bibliography (each book opens full-screen to a quote), a sideways-scrolling carousel of 25 suspicious testimonials, a random blessing generator and a form to request an audience. Styled like a stained-glass, purple-and-gold ecclesiastical poster.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Cormorant+Garamond:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: pompous, devout, deadpan; a man who wrote his own hagiography
+   IDEA: an illuminated parish bulletin crossed with a 1999 personal homepage
+   PICTURE: the Monsignor in a stained-glass arch, LED halo on an extension cord, thurible swinging
+   COLOUR and TYPE: deep violet field, amaranth piping, gold leaf; blackletter name, Cormorant heads, EB Garamond body
+   LAYOUT: centred poster hero flanked by two plaques, then alternating bands down to a guestbook-era footer */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#140a1a);--ink:light-dark(#22102b,#f3e9f7);--soft:light-dark(#5e4a68,#c7b4d1);--card:light-dark(#f6effa,#21122a);--line:light-dark(#e3d4ea,#3a2645);--mag:light-dark(#b0124f,#ff6fa5);--gold:light-dark(#8a6206,#e8b931);--vi:#3b0f4a;--vi2:#2a0936;--g:#e8b931}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip}
+h2{font:700 clamp(32px,4.4vw,48px)/1.05 "Cormorant Garamond",Georgia,serif;margin:0 0 .35em;text-wrap:balance}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:19px;max-width:66ch;color:var(--soft);margin:0 0 1.6em}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.btn{font:600 18px "Cormorant Garamond",serif;min-height:44px;padding:10px 22px;border-radius:999px;border:2px solid var(--g);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--mag);outline-offset:3px}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px}.stack td{display:flow-root;border:0!important;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:500;color:var(--soft)}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+nav{background:var(--vi2);color:#f3e9f7;padding:10px max(5vw,16px);border-bottom:1px solid #ffffff1f}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;justify-content:space-between}
+nav b{font:400 24px "UnifrakturMaguntia",serif;color:var(--g)}
+nav ul{display:flex;flex-wrap:wrap;gap:2px 18px;list-style:none;margin:0;padding:0}
+nav a{color:#f3e9f7;text-decoration:none;font-size:16px;padding:8px 0;display:inline-block}
+nav a:hover{color:var(--g)}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
+</style>
+<nav><div class="wrap"><b>Monsignor Beric</b>
+<ul><li><a href="#life">His Life</a></li><li><a href="#rival">The Rivalry</a></li><li><a href="#rite">His Mass</a></li><li><a href="#miracles">Miracles</a></li><li><a href="#cause">His Cause</a></li><li><a href="#works">Works</a></li><li><a href="#praise">Praise</a></li><li><a href="#blessing">Blessings</a></li><li><a href="#audience">Request an Audience</a></li></ul></div></nav>
+
+<style>
+.hero{background:radial-gradient(ellipse at 50% 30%,#5a1a6e 0,var(--vi) 55%,var(--vi2) 100%);color:#f6eefa;text-align:center}
+.hero .kick{font-style:italic;color:#d9c3e3;margin:0}
+.hero h1{font:400 clamp(54px,10vw,128px)/1 "UnifrakturMaguntia",serif;color:var(--g);margin:.08em 0 .1em;text-shadow:0 3px 0 #1a0522,0 0 40px #e8b93155}
+.hero .tag{font-size:clamp(18px,2.2vw,22px);max-width:52ch;margin:0 auto 1.4em}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:center;text-align:start}
+.plaque{background:#ffffff0d;border:1px solid #e8b93166;border-radius:18px;padding:20px 22px}
+.plaque h3{font:700 22px "Cormorant Garamond",serif;color:var(--g);margin:0 0 10px}
+.plaque dl{margin:0;display:grid;grid-template-columns:auto auto;gap:6px 12px}
+.plaque dt{color:#d9c3e3}.plaque dd{margin:0;text-align:right;font-weight:500;white-space:nowrap}
+.plaque p{margin:0 0 10px}.big{font:700 52px/1 "Cormorant Garamond",serif;color:var(--g)}
+.hero .fig{min-height:clamp(380px,46vw,560px)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+.ctas .btn:first-child{background:var(--g);color:var(--vi2)}.ctas .btn{color:var(--g)}
+.note{font-size:14px;color:#cdb6d8;margin-top:18px}
+.swing{transform-box:view-box;transform-origin:318px 352px;animation:swing 2.6s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(20deg)}}
+.halo{animation:flick 5s steps(1) infinite}@keyframes flick{0%,93%,97%{opacity:1}95%{opacity:.35}}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hgrid .fig{grid-column:1/-1;order:-1}}
+@media(max-width:600px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero band"><div class="wrap">
+<p class="kick">The Official Website of the Very Reverend &amp; Exceptionally Humble</p>
+<h1>Monsignor Beric</h1>
+<p class="tag">Shepherd. Visionary. Two-time runner-up, Tri-County Thurible Swinging Invitational.</p>
+<div class="hgrid">
+<aside class="plaque"><h3>By the numbers</h3><dl>
+<dt>Longest homily</dt><dd>11 h 42 min</dd>
+<dt>Miracles claimed</dt><dd>14</dd>
+<dt>Miracles confirmed</dt><dd>0 (yet)</dd>
+<dt>Halo output</dt><dd>40 W</dd>
+<dt>Thurible radius</dt><dd>9 ft</dd>
+<dt>Humility</dt><dd>Unmatched</dd></dl></aside>
+<div class="fig"><svg viewBox="0 0 400 500" role="img" aria-label="Portrait of Monsignor Beric in a stained-glass arch, wearing a magenta skullcap and black cassock, with a glowing halo plugged into the wall by an extension cord, swinging a golden thurible">
+<defs>
+<clipPath id="arch"><path d="M40 500V200A160 160 0 0 1 360 200V500Z"/></clipPath>
+<pattern id="glass" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#7b2d8e"/><rect x="40" width="40" height="40" fill="#1f4e9a"/><rect y="40" width="40" height="40" fill="#b8860b"/><rect x="40" y="40" width="40" height="40" fill="#8e1a3e"/><path d="M0 0H80V80H0ZM40 0V80M0 40H80" fill="none" stroke="#120616" stroke-width="3"/></pattern>
+<radialGradient id="light" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffe38a"/><stop offset="1" stop-color="#b8860b"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#arch)"><rect width="400" height="500" fill="url(#glass)"/><rect width="400" height="500" fill="url(#light)"/><rect width="400" height="500" fill="#2a0936" opacity=".25"/></g>
+<path d="M40 500V200A160 160 0 0 1 360 200V500" fill="none" stroke="url(#gold)" stroke-width="14"/>
+<path d="M54 500V200A146 146 0 0 1 346 200V500" fill="none" stroke="#ffe38a" stroke-width="2" opacity=".6"/>
+<path d="M286 238C336 262 300 330 348 360S318 462 352 492" fill="none" stroke="#151015" stroke-width="5" stroke-linecap="round"/>
+<rect x="342" y="484" width="20" height="14" rx="3" fill="#2b2b2b"/><path d="M347 498v8M357 498v8" stroke="#9a9a9a" stroke-width="3"/>
+<circle class="halo" cx="200" cy="210" r="92" fill="none" stroke="#ffe27a" stroke-width="11" filter="url(#glow)"/>
+<path d="M60 500C70 405 122 348 200 338 278 348 330 405 340 500Z" fill="#1b1420"/>
+<path d="M200 346V500" stroke="#c2185b" stroke-width="3"/>
+<g fill="#c2185b"><circle cx="200" cy="362" r="4.5"/><circle cx="200" cy="386" r="4.5"/><circle cx="200" cy="410" r="4.5"/><circle cx="200" cy="434" r="4.5"/></g>
+<rect x="96" y="455" width="208" height="24" rx="4" fill="#8e1a5e"/><rect x="96" y="455" width="208" height="5" fill="#c2185b"/>
+<rect x="178" y="290" width="44" height="52" fill="#e9b892"/>
+<path d="M172 330Q200 346 228 330V342H172Z" fill="#111"/><rect x="192" y="331" width="16" height="10" rx="2" fill="#fff"/>
+<ellipse cx="140" cy="240" rx="12" ry="17" fill="#e9b892"/><ellipse cx="260" cy="240" rx="12" ry="17" fill="#e9b892"/>
+<ellipse cx="200" cy="236" rx="60" ry="67" fill="#f2c7a3"/>
+<path d="M143 222c-4-22 6-38 16-44M257 222c4-22-6-38-16-44" stroke="#b9b2ad" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M160 186Q200 146 240 186Q200 175 160 186Z" fill="#c2185b"/><circle cx="200" cy="162" r="3.5" fill="#c2185b"/>
+<path d="M168 214q12-12 26-3M206 211q14-9 26 3" stroke="#6d6259" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M174 234q9-7 18 0M208 234q9-7 18 0" stroke="#2b1a14" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<circle cx="168" cy="258" r="11" fill="#e8708a" opacity=".45"/><circle cx="232" cy="258" r="11" fill="#e8708a" opacity=".45"/>
+<path d="M200 238q-9 20 0 27q6 2 9-2" stroke="#b97a5a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M200 270c-14-9-34-7-44 4-6 6-16 6-20-2 4 15 22 19 34 13 12-6 22-8 30-6 8-2 18 0 30 6 12 6 30 2 34-13-4 8-14 8-20 2-10-11-30-13-44-4z" fill="#7a6e66"/>
+<path d="M186 287q14 9 28 0" stroke="#7a3b2e" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M176 299q24 13 48 0" stroke="#c99472" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<g class="swing"><g transform="translate(318 352)">
+<path d="M0 0L-15 82M0 0L15 82M0 0V70" stroke="#d4a72c" stroke-width="2"/>
+<g fill="#d9d4de" opacity=".7"><circle cx="2" cy="58" r="7"/><circle cx="-7" cy="42" r="9"/><circle cx="5" cy="24" r="11"/></g>
+<path d="M-19 84Q0 58 19 84Z" fill="url(#gold)"/><path d="M-23 84H23Q21 112 0 116-21 112-23 84Z" fill="#c9971c"/><path d="M-23 84H23" stroke="#7a5a08" stroke-width="2"/>
+<g fill="#7a5a08"><circle cx="-9" cy="96" r="2.4"/><circle cx="0" cy="98" r="2.4"/><circle cx="9" cy="96" r="2.4"/></g>
+</g></g>
+<path d="M272 404Q300 384 316 360" stroke="#1b1420" stroke-width="26" fill="none" stroke-linecap="round"/>
+<circle cx="318" cy="352" r="13" fill="#f2c7a3"/>
+</svg></div>
+<aside class="plaque"><h3>Current status</h3>
+<p>Awaiting a phone call from Rome. Phone fully charged, every night, since 1993.</p>
+<p style="margin:14px 0 4px;color:#d9c3e3">Days since last mistaken for a Cardinal</p>
+<div class="big">0</div>
+<p style="font-size:15px;color:#d9c3e3;margin:6px 0 0">He wore a red scarf. On purpose. It is July.</p></aside>
+</div>
+<div class="ctas"><a class="btn" href="#blessing">Receive a blessing</a><a class="btn" href="#audience">Request an audience</a></div>
+<p class="note">A work of parody. Monsignor Beric, his rivals, his miracles and his halo are invented.</p>
+</div></header>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tl time{font:700 32px/1 "Cormorant Garamond",serif;color:var(--mag)}
+.tl b{font-weight:500}.tl p{margin:2px 0 0;max-width:70ch}
+@media(max-width:520px){.tl li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section id="life" class="band"><div class="wrap">
+<h2>A life of service, mostly to himself</h2>
+<p class="lede">Born Bericus Aloysius Thornwhistle at sea, aboard a ferry exactly halfway between two dioceses (so that, as he puts it, "no bishop could claim me"), the future Monsignor arrived already clearing his throat. His mother called the labour "brief, considering everything that came after." He dropped the surname at age six, explaining that it "distracts from the Beric."</p>
+<ol class="tl">
+<li><time>1958</time><div><b>Born.</b><p>The attending midwife reportedly whispered, "Oh no, he's sermonizing." He was. It was about the lighting.</p></div></li>
+<li><time>1966</time><div><b>Altar boy, briefly.</b><p>Overloaded the Christmas Eve thurible "to make a statement." Three fire engines attended Midnight Mass. He still refers to it as "my first Pentecost."</p></div></li>
+<li><time>1977</time><div><b>Enters seminary.</b><p>Graduates <i>summa cum lucky</i>. His thesis, "On Being Right," runs 1,140 pages and cites only himself.</p></div></li>
+<li><time>1984</time><div><b>Ordained.</b><p>His first homily on the parable of the mustard seed lasts three hours and is entirely about mustard. Dijon is condemned. Parishioners still bring it up.</p></div></li>
+<li><time>1993</time><div><b>Becomes Monsignor.</b><p>Through a clerical error. His paperwork read "Mr. Beric"; a tired diocesan secretary added two letters and a sense of destiny. He has never corrected it. Rome is "aware."</p></div></li>
+<li><time>2001</time><div><b>Founds the Beric Foundation for the Advancement of Beric.</b><p>Board of directors: Monsignor Beric. Treasurer: Monsignor Beric. Annual gala attendance: Monsignor Beric and a very patient caterer.</p></div></li>
+<li><time>2011</time><div><b>Sets the regional homily record.</b><p>"Concerning Pews: Wood, Mercy and Lumbar Support," 11 hours 42 minutes. Two weddings and a christening were scheduled to start during it. All three were moved to the parking lot.</p></div></li>
+<li><time>2019</time><div><b>Banned from Diocesan Bingo Night.</b><p>For "prophesying the numbers." He maintains he was simply praying loudly in the correct order.</p></div></li>
+<li><time>2022</time><div><b>The Gymnasium Mass.</b><p>To impress a visiting bishop, he holds Mass on the Perpetual Parking Prep basketball court: folding chairs, no kneelers, full kneeling throughout. Many knees are lost, including both of his. He has campaigned to ban the practice ever since, and takes full credit for noticing. See <a href="#cause" style="color:var(--mag)">His Cause</a>.</p></div></li>
+<li><time>2024</time><div><b>Installs his own halo.</b><p>A 40-watt LED ring light, mounted on a bent coat hanger, powered through a 25-foot orange extension cord he calls "the umbilical of grace."</p></div></li>
+<li><time>Today</time><div><b>Waiting.</b><p>For the call. It is coming. He has a ringtone picked out (Gregorian, remixed).</p></div></li>
+</ol></div></section>
+
+<style>
+#rival{background:var(--card)}
+table{width:100%;border-collapse:collapse;background:var(--bg);border-radius:14px;overflow:hidden}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font:700 19px "Cormorant Garamond",serif;background:var(--vi);color:var(--g)}
+td:nth-child(2){font-weight:500;color:var(--mag)}td:last-child{font-style:italic;color:var(--soft)}
+.rhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,4vw,48px);align-items:center;margin-bottom:1.6em}.rhead .lede{margin:0}
+.plum{margin:0;width:clamp(170px,20vw,230px);text-align:center}.plum svg{width:100%;height:auto;display:block;filter:drop-shadow(0 10px 18px #0003)}
+.plum figcaption{font-size:14px;line-height:1.4;color:var(--soft);font-style:italic;margin-top:8px}
+@media(max-width:600px){.rhead{grid-template-columns:minmax(0,1fr)}.plum{justify-self:center}}
+.plum{cursor:pointer;outline:none}.plum:focus-visible svg{outline:3px solid var(--mag);outline-offset:4px;border-radius:50%}
+.plum svg *{transition:opacity .35s,fill .45s,stroke .45s}
+.plum .pd{opacity:0}.plum .cd{display:none}
+.plum:hover .pd,.plum:focus .pd{opacity:1}.plum:hover .pn,.plum:focus .pn{opacity:0}
+.plum:hover .cn,.plum:focus .cn{display:none}.plum:hover .cd,.plum:focus .cd{display:inline;color:var(--mag);font-style:normal;font-weight:500}
+.plum:hover .pbg,.plum:focus .pbg{fill:#9e0f19}.plum:hover .pring,.plum:focus .pring{stroke:#ff5a1f}.plum:hover .pskin,.plum:focus .pskin{fill:#f0b09a}
+.plum .phorn{transform:translateY(16px);transform-box:fill-box;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .3s}
+.plum:hover .phorn,.plum:focus .phorn{transform:none}
+.plum:hover svg,.plum:focus svg{animation:rumble .1s linear 5}
+@keyframes rumble{25%{transform:translate(-2px,1px) rotate(-1deg)}75%{transform:translate(2px,-1px) rotate(1deg)}}
+.ptip{display:block;font-size:13px;margin-top:4px;color:var(--soft)}
+</style>
+<section id="rival" class="band"><div class="wrap">
+<div class="rhead"><div>
+<h2>Monsignor Beric vs. Father Desmond Plum</h2>
+<p class="lede">An entirely objective comparison, prepared by Monsignor Beric, of the two clergymen of Our Lady of Perpetual Parking. Father Plum declined to comment, which the Monsignor considers "a concession."</p></div>
+<figure class="plum" tabindex="0"><svg viewBox="0 0 240 240" role="img" aria-label="Sketch of Father Plum: a long narrow face, an oversized black skullcap, sharply angled mean eyebrows, beady eyes, a pointy nose, a curly handlebar mustache and a smirk. On hover the background turns red, horns rise from under the skullcap, his eyes glow and he grins with little fangs.">
+<defs><clipPath id="pc"><circle cx="120" cy="120" r="108"/></clipPath>
+<radialGradient id="pf" cx=".5" cy="1" r=".85"><stop offset="0" stop-color="#ffb02e"/><stop offset=".45" stop-color="#ff4b1f" stop-opacity=".8"/><stop offset="1" stop-color="#ff4b1f" stop-opacity="0"/></radialGradient>
+<filter id="pg" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<circle class="pbg" cx="120" cy="120" r="108" fill="#5b2350"/>
+<g clip-path="url(#pc)">
+<rect class="pd" width="240" height="240" fill="url(#pf)"/>
+<path d="M24 240C34 200 72 180 120 176 168 180 206 200 216 240Z" fill="#18121a"/>
+<rect x="104" y="148" width="32" height="34" fill="#e2b998"/>
+<path d="M98 170Q120 184 142 170V182H98Z" fill="#0d0d0d"/><rect x="113" y="172" width="14" height="9" rx="2" fill="#fff"/>
+<ellipse class="pskin" cx="80" cy="114" rx="8" ry="12" fill="#e2b998"/><ellipse class="pskin" cx="160" cy="114" rx="8" ry="12" fill="#e2b998"/>
+<ellipse class="pskin" cx="120" cy="110" rx="40" ry="53" fill="#efcfb0"/>
+<path d="M83 102c-3-14 2-24 8-28M157 102c3-14-2-24-8-28" stroke="#2b2026" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g class="pd phorn" fill="#7a0a10" stroke="#3d0508" stroke-width="2" stroke-linejoin="round"><path d="M90 74Q74 52 78 28Q90 50 104 66Z"/><path d="M150 74Q166 52 162 28Q150 50 136 66Z"/></g>
+<path d="M80 76Q120 30 160 76Q120 63 80 76Z" fill="#141114"/><circle cx="120" cy="46" r="4" fill="#141114"/>
+<path class="pn" d="M90 93L115 105M150 93L125 105" stroke="#241a1e" stroke-width="8" stroke-linecap="round"/>
+<path class="pd" d="M84 82L116 106M156 82L124 106" stroke="#1a0a0d" stroke-width="9" stroke-linecap="round"/>
+<circle class="pn" cx="106" cy="113" r="3.6" fill="#1a1014"/><circle class="pn" cx="134" cy="113" r="3.6" fill="#1a1014"/>
+<g class="pd"><circle cx="106" cy="113" r="8" fill="#ff2a1a" filter="url(#pg)"/><circle cx="134" cy="113" r="8" fill="#ff2a1a" filter="url(#pg)"/><circle cx="106" cy="113" r="4" fill="#ffd23a"/><circle cx="134" cy="113" r="4" fill="#ffd23a"/></g>
+<path d="M99 118q7 3 14 0M127 118q7 3 14 0" stroke="#9a6f55" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M121 112L113 136Q118 139 125 135" stroke="#b98a68" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 143C108 137 96 139 90 145C84 151 75 150 75 143C75 136 84 135 86 141M122 143C132 137 144 139 150 145C156 151 165 150 165 143C165 136 156 135 154 141" stroke="#2b2026" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path class="pn" d="M109 155q11 4 22-4" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<g class="pd"><path d="M102 151Q120 166 138 148" stroke="#4a0a0e" stroke-width="3" fill="#4a0a0e" stroke-linecap="round"/><path d="M109 155l3 7 3-5ZM125 157l3 5 3-7Z" fill="#fff"/></g>
+<path d="M114 163q6 3 12 0" stroke="#d2a986" stroke-width="2" fill="none" stroke-linecap="round"/>
+</g>
+<circle class="pring" cx="120" cy="120" r="108" fill="none" stroke="#e8b931" stroke-width="6"/>
+</svg>
+<figcaption><span class="cn">Fr. Desmond Plum, sketched by Monsignor Beric from memory, during a homily (his own). Note the skullcap.</span><span class="cd">Fr. Plum as he truly appears, according to the Monsignor, whenever his Mass ends on time.</span><span class="ptip">Hover or tap, if you dare.</span></figcaption></figure></div>
+<table class="stack"><thead><tr><th>Measure</th><th>Monsignor Beric</th><th>Fr. Plum</th><th>The Monsignor's remarks</th></tr></thead><tbody>
+<tr><td>Title</td><td>Monsignor (on paper)</td><td>Father</td><td>Paper is binding. It says so on the paper.</td></tr>
+<tr><td>Skullcap diameter</td><td>6.1 in</td><td>6.3 in</td><td>Suspicious. I am keeping notes.</td></tr>
+<tr><td>Longest homily</td><td>11 h 42 min</td><td>14 min</td><td>Lazy.</td></tr>
+<tr><td>Halo</td><td>Yes, 40 W</td><td>None</td><td>Some of us invest in our ministry.</td></tr>
+<tr><td>Parishioners awake at final blessing</td><td>3</td><td>All of them</td><td>Clearly over-caffeinated.</td></tr>
+<tr><td>Miracles claimed</td><td>14</td><td>0</td><td>Coward.</td></tr>
+<tr><td>Thurible swing radius</td><td>9 ft</td><td>2 ft (regulation)</td><td>Regulations are for the unanointed.</td></tr>
+<tr><td>Beloved by the parish</td><td>Spiritually</td><td>Visibly</td><td>The spiritual kind counts double.</td></tr>
+</tbody></table></div></section>
+
+<style>
+#rite{background:var(--vi);color:#f6eefa}#rite h2{color:var(--g)}#rite .lede{color:#d9c3e3}
+.prog{background:#fbf8f2;color:#22102b;max-width:880px;margin:0 auto;border-radius:6px;padding:clamp(20px,4vw,48px);box-shadow:0 20px 50px #0007}
+.prog header{text-align:center;border-bottom:2px solid #22102b;padding-bottom:14px}
+.prog header b{font:400 clamp(28px,4vw,38px)/1.1 "UnifrakturMaguntia",serif;display:block;color:#3b0f4a}
+.prog header span{font-style:italic;color:#5e4a68}
+.prog h3{font:700 23px "Cormorant Garamond",serif;color:#3b0f4a;margin:24px 0 4px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:10px 12px;border-top:1px solid #0000001a;border-left:4px solid transparent}
+.row.add{border-left-color:#c9971c;background:#c9971c17}
+.row b{font-weight:500}.row p{margin:2px 0 0;color:#4a3a52;font-size:16px}
+.row time{white-space:nowrap;color:#5e4a68;font-variant-numeric:tabular-nums}
+.row .tg{font-size:13px;color:#8a6206;font-style:italic;margin-left:8px;white-space:nowrap}
+.tot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-top:2px solid #22102b;margin-top:16px;padding-top:12px;font:700 23px "Cormorant Garamond",serif}
+.tot small{font:italic 400 16px "EB Garamond",serif;color:#5e4a68;width:100%}
+.fn{font-size:15px;color:#4a3a52;margin:12px 0 0}.fn b{font-weight:500}
+</style>
+<section id="rite" class="band"><div class="wrap">
+<h2>The Beric Rite: a few small additions</h2>
+<p class="lede">The Monsignor reveres the Mass deeply. He simply feels it could use more of him. Below is the order of worship handed out at Our Lady of Perpetual Parking each Sunday. Gold rows are his additions. The Diocese has sent eleven letters about them; he has framed all eleven.</p>
+<div class="prog">
+<header><b>Order of Worship</b><span>Our Lady of Perpetual Parking &middot; Sundays at 10:30 &middot; Please silence your phones (except his)</span></header>
+<h3>Introductory rites</h3>
+<div class="row"><div><b>Entrance procession</b><p>The congregation is seated. So far, so normal.</p></div><time>3 min</time></div>
+<div class="row add"><div><b>The Second Entrance</b><span class="tg">Beric addition</span><p>Once everyone is settled, the Monsignor enters again, alone, to a hymn of his own composition, "Lo, He Approacheth." Brother Fennimore plugs in the halo on the final chord.</p></div><time>9 min</time></div>
+<div class="row add"><div><b>Penitential act, extended</b><span class="tg">Beric addition</span><p>As written, plus a short pause for the congregation to repent of not appreciating him sufficiently last week.</p></div><time>6 min</time></div>
+<div class="row add"><div><b>Gloria, with key changes</b><span class="tg">Beric addition</span><p>One key change. Then another. Then a third, which only he can reach and which the organist has formally requested be retired.</p></div><time>8 min</time></div>
+<h3>Liturgy of the Word</h3>
+<div class="row"><div><b>First reading, psalm, second reading</b><p>Unchanged, although he mouths along from the chair to show he knows them.</p></div><time>12 min</time></div>
+<div class="row add"><div><b>The Third Reading</b><span class="tg">Beric addition</span><p>From <i>Thou Shalt Not Not</i>, Vol. IV, read by the author, who pauses after each sentence so that it may sink in. Placed just before the Gospel, where he says it "flows naturally."</p></div><time>22 min</time></div>
+<div class="row"><div><b>Gospel</b><p>Untouched. He does stand slightly closer to it than is strictly necessary.</p></div><time>4 min</time></div>
+<div class="row add"><div><b>Homily, Part I of III</b><span class="tg">Beric addition</span><p>Covers the Gospel, briefly, then the lighting in the sanctuary, at length.</p></div><time>45 min</time></div>
+<div class="row"><div><b>Creed</b><p>Recited as written.</p></div><time>3 min</time></div>
+<div class="row add"><div><b>Homily, Part II</b><span class="tg">Beric addition</span><p>Delivered immediately after the Creed, "to clarify the Creed." The Creed did not ask.</p></div><time>30 min</time></div>
+<h3>Liturgy of the Eucharist</h3>
+<div class="row add"><div><b>Second and third collections</b><span class="tg">Beric addition</span><p>Taken up with the regular offertory. One for the Beric Foundation for the Advancement of Beric, one for the halo's electric bill.</p></div><time>7 min</time></div>
+<div class="row"><div><b>Eucharistic prayer and Communion</b><p>Unchanged. Even he knows better.</p></div><time>15 min</time></div>
+<h3>Concluding rites</h3>
+<div class="row add"><div><b>Announcements, with reviews</b><span class="tg">Beric addition</span><p>Includes his own review of last week's Mass (four and a half stars; "would preach again") and the week's Fr. Plum skullcap measurements.</p></div><time>10 min</time></div>
+<div class="row add"><div><b>Homily, Part III</b><span class="tg">Beric addition</span><p>Technically part of the announcements. Technically.</p></div><time>28 min</time></div>
+<div class="row add"><div><b>Final blessing, full radius</b><span class="tg">Beric addition</span><p>Given with the thurible at its full nine-foot swing. The first three rows are asked to duck.</p></div><time>5 min</time></div>
+<div class="row add"><div><b>Encore blessing</b><span class="tg">Beric addition</span><p>Given only if the applause is sufficient. It has always been judged sufficient. By him.</p></div><time>4 min</time></div>
+<div class="row add"><div><b>The Receiving Line</b><span class="tg">Beric addition</span><p>Replaces the usual handshakes at the door. Held at the front, attendance mandatory. Each parishioner thanks him; he replies, "You're welcome."</p></div><time>19 min</time></div>
+<div class="tot"><span>Total running time</span><span>3 h 50 min</span><small>A standard Sunday Mass runs about an hour. He considers the other two hours and fifty minutes "value added."</small></div>
+<p class="fn"><b>Seasonal additions.</b> In Lent: the annual Condemnation of Dijon. At Christmas: a live nativity in which he plays all three kings.</p>
+<p class="fn"><b>Standing rule since 2022.</b> No kneeling on any surface but a padded kneeler. He announces this every week while looking directly at the bishop's chair.</p>
+</div></div></section>
+
+<style>
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.m{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--bg)}
+.m h3{font:700 23px/1.15 "Cormorant Garamond",serif;margin:0 0 8px}.m p{margin:0 0 14px}
+.pill{display:inline-block;font-size:14px;padding:3px 12px;border-radius:999px;border:1px solid}
+.pend{color:var(--gold);border-color:var(--gold)}.rej{color:var(--mag);border-color:var(--mag)}
+</style>
+<section id="miracles" class="band"><div class="wrap">
+<h2>Miracles, pending (very pending)</h2>
+<p class="lede">Each of these has been submitted to the Vatican by registered mail, fax, and on one occasion by a pigeon. Selected highlights from the dossier of fourteen:</p>
+<div class="mgrid">
+<div class="m"><h3>The Multiplication of the Fish Sticks</h3><p>Lenten Friday, 1997. Forty fish sticks fed forty-one people. The forty-first person was the Monsignor, who "felt full in spirit."</p><span class="pill pend">Under review since 1997</span></div>
+<div class="m"><h3>Water into slightly warmer water</h3><p>A glass left on the rectory windowsill, blessed at 9 a.m., was noticeably warmer by noon.</p><span class="pill rej">Rejected: "the sun"</span></div>
+<div class="m"><h3>The Finding of the Remote</h3><p>Lost for three years. Revealed to him in a dream. It was in the baptismal font.</p><span class="pill pend">Pending</span></div>
+<div class="m"><h3>The Generous Meter of Elm Street</h3><p>He laid hands upon a parking meter and it returned forty cents.</p><span class="pill rej">Rejected: "it was broken"</span></div>
+<div class="m"><h3>Stigmata (left palm only)</h3><p>Appeared suddenly during the 10:30 Mass while he was turning to hymn 412.</p><span class="pill rej">Rejected: "paper cut"</span></div>
+<div class="m"><h3>Communion with the Birds</h3><p>He spoke at length to a pigeon about his career. The pigeon did not leave. He takes this as total agreement.</p><span class="pill pend">Pending; pigeon unavailable</span></div>
+</div></div></section>
+
+<style>
+#cause{background:var(--card)}
+.letter{background:var(--bg);border:2px solid var(--gold);border-radius:6px;padding:clamp(20px,3vw,36px);max-width:760px;box-shadow:0 10px 30px #0000001a}
+.letter p{margin:0 0 14px;font-size:18px}.letter .sal{font-style:italic;color:var(--soft)}
+.letter .sig{font:400 30px "UnifrakturMaguntia",serif;color:var(--mag);margin:18px 0 0}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.cst{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.cst li{border-bottom:1px solid var(--line);padding-bottom:12px}
+.cst b{display:block;font:700 44px/1 "Cormorant Garamond",serif;color:var(--mag)}
+@media(max-width:760px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="cause" class="band"><div class="wrap">
+<h2>His cause: abolish kneeling on basketball courts</h2>
+<p class="lede">In 2022, to impress a visiting bishop, the Monsignor moved Mass into the Perpetual Parking Prep gymnasium. Folding chairs. No kneelers. He then called for "the full kneel, every time, slowly, so His Excellency can see it." The congregation knelt on regulation hardwood for seventy minutes. Several have not fully stood up since. He has fought tirelessly ever since to ban the very thing he did.</p>
+<div class="cgrid">
+<div class="letter">
+<p class="sal">To the Bishop, the School Board, the Athletic Director, and (cc) Rome:</p>
+<p>I write to demand an immediate ban on kneeling upon basketball courts, a practice I can only describe as <b>inhumane</b>. The hardwood floor was made for sneakers and dreams, not for the human kneecap. Somewhere beneath the free-throw line lies what remains of my cartilage.</p>
+<p>Some have pointed out that the gymnasium Mass was my idea. I reject this framing. I was simply the first to suffer, and therefore the first to see the light. (Also the scoreboard, which was left on all morning: HOME 0, GUESTS 0.)</p>
+<p>Until the ban is passed, I propose kneelers, cushions, or at the very least the gymnastics mats from the supply closet, which I have already blessed.</p>
+<p class="sig">Monsignor Beric</p>
+<p class="sal" style="margin:0">Written standing, as kneeling is no longer an option.</p>
+</div>
+<ul class="cst">
+<li><b>70 min</b>Spent kneeling on regulation hardwood</li>
+<li><b>0</b>Kneelers provided. "An oversight by whoever planned it," he says. He planned it.</li>
+<li><b>1</b>Cushion in the whole gym. It went to the bishop.</li>
+<li><b>3</b>Knee pads he now wears at once, "in solidarity with the oppressed knee"</li>
+</ul>
+</div></div></section>
+
+<style>
+#works{background:var(--vi);color:#f6eefa}#works .lede{color:#d9c3e3}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:22px}
+.book{aspect-ratio:2/3;border:0;font:inherit;text-align:left;cursor:pointer;border-radius:4px 12px 12px 4px;padding:22px 18px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:inset 10px 0 0 #0003,0 12px 24px #0006;color:#fff;transition:transform .25s,box-shadow .25s}
+.book:hover,.book:focus-visible{transform:translateY(-8px) rotate(-1.5deg);box-shadow:inset 10px 0 0 #0003,0 22px 34px #0008}
+.book:focus-visible{outline:3px solid var(--g);outline-offset:4px}
+.book .t{display:block;font:700 23px/1.1 "Cormorant Garamond",serif;margin:0;border-top:2px solid var(--g);border-bottom:2px solid var(--g);padding:10px 0}
+.book small{font-size:14px;opacity:.9}.book i{font-size:14px;color:var(--g)}
+.book .peek{font-size:14px;color:var(--g);margin-top:6px;display:block}
+</style>
+<section id="works" class="band"><div class="wrap">
+<h2>Collected works</h2>
+<p class="lede">Available wherever books are sold, and in a box in the rectory garage, where most of them are. Select a volume to look inside.</p>
+<div class="shelf">
+<button type="button" class="book" data-i="0" style="background:#7b1d3f"><i>Vols. I to IX</i><span class="t">Thou Shalt Not Not: Collected Homilies</span><small>3,912 pages. Bookmark included, required.<span class="peek">Open the book</span></small></button>
+<button type="button" class="book" data-i="1" style="background:#1f4e6e"><i>Self-help</i><span class="t">The Purpose-Driven Thurible</span><small>"Swing wider." A 12-step program with 40 steps.<span class="peek">Open the book</span></small></button>
+<button type="button" class="book" data-i="2" style="background:#6b4c0a"><i>Anthology</i><span class="t">Chicken Soup for the Sacristan</span><small>Contains no soup. Readers have noticed.<span class="peek">Open the book</span></small></button>
+<button type="button" class="book" data-i="3" style="background:#4a2a5c"><i>Audiobook, 31 hours</i><span class="t">Pews: A Love Story</span><small>Read by the author, who pauses for applause.<span class="peek">Open the book</span></small></button>
+<button type="button" class="book" data-i="4" style="background:#2b2b33"><i>Forthcoming</i><span class="t">Me, Rome, and the Phone Call That Is Surely Coming</span><small>Final chapter not yet written. Awaiting call.<span class="peek">Open the book</span></small></button>
+</div></div></section>
+
+<style>
+dialog#bk{border:0;padding:0;background:none;width:min(1040px,94vw);max-width:none;height:min(660px,88vh);max-height:none;overflow:visible;color:#22102b}
+dialog#bk::backdrop{background:#14051ad9}
+.ob{--bc:#7b1d3f;position:relative;height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);perspective:2400px;border-radius:6px 16px 16px 6px;background:var(--bc);padding:14px;box-shadow:0 30px 90px #000b}
+.pg{background:#fbf8f2;padding:clamp(22px,4vw,52px);overflow:auto;display:flex;flex-direction:column}
+.pg.l{border-radius:4px 0 0 4px;box-shadow:inset -22px 0 26px -20px #0005;justify-content:space-between;gap:20px}
+.pg.r{border-radius:0 4px 4px 0;box-shadow:inset 22px 0 26px -20px #0005;justify-content:center}
+.pg .gen{font-style:italic;color:#7a6080;margin:0}
+#bk-t{font:700 clamp(28px,3.4vw,42px)/1.08 "Cormorant Garamond",serif;margin:8px 0 10px;text-wrap:balance}
+.pg .by{font:400 26px "UnifrakturMaguntia",serif;color:var(--bc);margin:0}
+.pg .src{font-style:italic;color:#5e4a68;border-top:1px solid #0002;padding-top:12px;margin:0}
+#bk-q{font:600 clamp(21px,2.5vw,30px)/1.32 "Cormorant Garamond",serif;margin:0}
+#bk-q::first-letter{font:400 3.3em/.8 "UnifrakturMaguntia",serif;float:left;margin:.04em .1em 0 0;color:var(--bc)}
+.bkrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.bkb{font:600 17px "Cormorant Garamond",serif;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--bc);background:none;color:#22102b;cursor:pointer}
+.bkb:focus-visible,#bk-x:focus-visible{outline:3px solid #c2185b;outline-offset:2px}
+#bk-n{color:#7a6080;font-size:15px;white-space:nowrap}
+#bk-x{position:absolute;top:22px;right:22px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:var(--bc);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.cov{position:absolute;top:0;bottom:0;left:50%;right:0;z-index:2;background:var(--bc);border-radius:0 16px 16px 0;transform-origin:left center;transform:rotateY(-180deg);backface-visibility:hidden;display:flex;align-items:center;justify-content:center;padding:36px;box-shadow:inset 12px 0 0 #0003;color:#fff;font:700 clamp(26px,3vw,40px)/1.1 "Cormorant Garamond",serif;text-align:center}
+.cov span{border-top:2px solid #e8b931;border-bottom:2px solid #e8b931;padding:14px 0}
+.ob.anim{animation:grow .4s ease-out}.ob.anim .cov{animation:flip 1s cubic-bezier(.6,.05,.3,1) .3s both}
+@keyframes grow{from{transform:scale(.55);opacity:0}}
+@keyframes flip{from{transform:rotateY(0)}to{transform:rotateY(-180deg)}}
+@media(max-width:700px){dialog#bk{height:min(720px,90vh)}.ob{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);padding:10px}.pg.l{border-radius:4px 4px 0 0;box-shadow:inset 0 -22px 26px -20px #0005;padding-right:70px}.pg.r{border-radius:0 0 4px 4px;box-shadow:none;justify-content:flex-start}.cov{left:0;border-radius:6px 16px 16px 6px}#bk-x{top:16px;right:16px}}
+</style>
+<dialog id="bk" aria-labelledby="bk-t"><div class="ob">
+<button id="bk-x" type="button" aria-label="Close book">&times;</button>
+<div class="pg l"><div><p class="gen" id="bk-g"></p><h3 id="bk-t"></h3><p class="by">by Monsignor Beric</p></div>
+<p class="src" id="bk-s"></p>
+<div class="bkrow"><button class="bkb" id="bk-p" type="button">Previous volume</button><button class="bkb" id="bk-nx" type="button">Next volume</button><span id="bk-n"></span></div></div>
+<div class="pg r"><p id="bk-q"></p></div>
+<div class="cov" aria-hidden="true"><span id="bk-ct"></span></div>
+</div></dialog>
+
+<style>
+.chead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:18px}.chead h2{margin:0}
+.cctl{display:flex;align-items:center;gap:10px}
+#qpos{color:var(--soft);font-size:15px;white-space:nowrap;margin-right:4px}
+.cbtn{width:44px;height:44px;border-radius:50%;border:2px solid var(--mag);background:none;color:var(--mag);font-size:26px;line-height:1;cursor:pointer}
+.cbtn:disabled{opacity:.35;cursor:default}
+.cbtn:focus-visible,.car:focus-visible{outline:3px solid var(--mag);outline-offset:3px}
+.car{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;overscroll-behavior-x:contain}
+.car>blockquote{flex:0 0 min(86%,340px);scroll-snap-align:start;display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-height:210px}
+blockquote{margin:0;padding:22px 24px;border-left:5px solid var(--mag);background:var(--card);border-radius:0 16px 16px 0}
+blockquote p{font:600 24px/1.25 "Cormorant Garamond",serif;margin:0 0 10px}
+blockquote footer{color:var(--soft);font-size:15px}
+</style>
+<section id="praise" class="band"><div class="wrap">
+<div class="chead"><h2>What people are saying</h2><div class="cctl"><span id="qpos" aria-live="polite">1 of 25</span><button class="cbtn" id="qprev" type="button" aria-label="Previous testimonials">&lsaquo;</button><button class="cbtn" id="qnext" type="button" aria-label="Next testimonials">&rsaquo;</button></div></div>
+<div class="car" id="car" tabindex="0" aria-label="Testimonials. Scroll sideways or use the arrow keys.">
+<blockquote><p>"The finest Monsignor I have ever known, and handsome too."</p><footer>A grateful parishioner (handwriting matches the Monsignor's)</footer></blockquote>
+<blockquote><p>"He blessed my car and it started."</p><footer>Gerald, 2009. It was a different car. His was in the shop.</footer></blockquote>
+<blockquote><p>"I came to the 10:30 Mass and left at 2:20. I have never felt so seen, or so hungry."</p><footer>Marjorie, pew 9</footer></blockquote>
+<blockquote><p>"He's very consistent."</p><footer>Fr. Desmond Plum, after a long pause</footer></blockquote>
+<blockquote><p>"Coo."</p><footer>A pigeon, Our Lady of Perpetual Parking belfry. Translated by Monsignor Beric.</footer></blockquote>
+<blockquote><p>"The halo tripped our breaker twice during the Gloria."</p><footer>Perpetual Parking facilities office</footer></blockquote>
+<blockquote><p>"I knelt at the three-point line in 2022 and my knee still sounds like a bingo cage."</p><footer>A parishioner, folding chair 112</footer></blockquote>
+<blockquote><p>"Eleven letters. We have sent eleven letters."</p><footer>The Diocese, visibly tired</footer></blockquote>
+<blockquote><p>"I asked for a quick blessing on my sandwich. It is now a different, older sandwich."</p><footer>Tony, parish picnic</footer></blockquote>
+<blockquote><p>"Please stop calling this number."</p><footer>The Vatican switchboard, on four separate occasions</footer></blockquote>
+<blockquote><p>"Five stars. Would be blessed by again."</p><footer>Monsignor Beric, reviewing Monsignor Beric</footer></blockquote>
+<blockquote><p>"Every week he asks me to measure Fr. Plum's skullcap. Every week it is the same size."</p><footer>Brother Fennimore, secretary</footer></blockquote>
+<blockquote><p>"The thurible took my toupee clean off. I regret nothing."</p><footer>Walt, row 2 (did not duck)</footer></blockquote>
+<blockquote><p>"Nobody in this town has ordered Dijon since 1984."</p><footer>Sal, owner of Sal's Deli</footer></blockquote>
+<blockquote><p>"We moved the wedding to the parking lot and honestly? It was lovely."</p><footer>The Kowalskis, married 2011, during the homily</footer></blockquote>
+<blockquote><p>"He played all three kings, and at one point, somehow, the camel."</p><footer>Live nativity attendee, 2023</footer></blockquote>
+<blockquote><p>"We keep a laminated card with his name on it by the station phone."</p><footer>Engine Company 7</footer></blockquote>
+<blockquote><p>"Please return the gymnastics mats."</p><footer>Coach Darlene, Perpetual Parking Prep</footer></blockquote>
+<blockquote><p>"Wrong number."</p><footer>Darryl</footer></blockquote>
+<blockquote><p>"I have filed a formal request to retire the third key change."</p><footer>The organist, sixth request this year</footer></blockquote>
+<blockquote><p>"He told me my parking was blessed. I got a ticket anyway."</p><footer>A parishioner, Elm Street meter</footer></blockquote>
+<blockquote><p>"Every Christmas he sends me a card. It is a photo of him, wearing my haircut."</p><footer>His barber</footer></blockquote>
+<blockquote><p>"Hmm."</p><footer>The Bishop, after the Gymnasium Mass (seated on the only cushion)</footer></blockquote>
+<blockquote><p>"I have never seen a man so happy to be mistaken for a Cardinal."</p><footer>The haberdasher who sold him the red scarf</footer></blockquote>
+<blockquote><p>"Now whenever I see a ring light, I feel I should go to confession."</p><footer>A former altar server</footer></blockquote>
+</div></div></section>
+
+<style>
+#blessing{background:linear-gradient(180deg,var(--vi2),var(--vi));color:#f6eefa;text-align:center}
+#bless-out{font:700 clamp(28px,4.4vw,46px)/1.15 "Cormorant Garamond",serif;color:var(--g);max-width:24ch;margin:10px auto 22px;min-height:2.4em;display:flex;align-items:center;justify-content:center;text-wrap:balance}
+.pop{animation:pop .5s ease-out}@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+#bless-btn{background:var(--g);color:var(--vi2)}
+#bless-n{display:block;margin-top:14px;color:#d9c3e3;font-size:15px}
+</style>
+<section id="blessing" class="band"><div class="wrap">
+<h2>Receive a blessing</h2>
+<p style="color:#d9c3e3;margin:0">Dispensed remotely by the Monsignor's halo. Suggested offering: one sincere compliment, delivered to his face.</p>
+<p id="bless-out" aria-live="polite">Press the button. Brace yourself.</p>
+<button id="bless-btn" class="btn" type="button">Bless me, Monsignor</button>
+<span id="bless-n">0 blessings dispensed</span>
+</div></section>
+
+<style>
+#audience .wrap{max-width:720px}
+form{display:grid;gap:16px}
+label{font-weight:500;display:grid;gap:6px}
+input,select,textarea{font:16px "EB Garamond",serif;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
+textarea{min-height:120px;resize:vertical}
+form .btn{background:var(--vi);color:var(--g);justify-self:start}
+#aud-reply{background:var(--card);border-left:5px solid var(--gold);padding:18px 20px;border-radius:0 14px 14px 0;margin-top:20px}
+#aud-reply b{font:700 20px "Cormorant Garamond",serif;display:block;margin-bottom:4px}
+</style>
+<section id="audience" class="band"><div class="wrap">
+<h2>Request an audience</h2>
+<p class="lede">Petitions are reviewed personally by Brother Fennimore, the Monsignor's secretary, webmaster and only remaining altar server.</p>
+<form id="aud">
+<label for="nm">Your name<input id="nm" name="nm" autocomplete="name" placeholder="e.g. Humble Petitioner"></label>
+<label for="why">Purpose of audience<select id="why" name="why">
+<option value="praise">To praise the Monsignor</option>
+<option value="car">Blessing of a vehicle</option>
+<option value="miracle">To witness a miracle</option>
+<option value="plum">I have information about Fr. Plum</option>
+<option value="other">Other (discouraged)</option></select></label>
+<label for="msg">Your message<textarea id="msg" name="msg" placeholder="Compliments are read first."></textarea></label>
+<button class="btn" type="submit">Submit petition</button>
+</form>
+<div id="aud-reply" hidden></div>
+</div></section>
+
+<style>
+.foot{background:var(--vi2);color:#cdb6d8;text-align:center;font-size:15px}
+.foot p{margin:6px 0}.ctr{display:inline-block;font:700 22px "Cormorant Garamond",serif;letter-spacing:.12em;background:#000;color:#7dff8a;padding:4px 14px;border-radius:6px;margin:6px 0 10px}
+</style>
+<footer class="foot band"><div class="wrap">
+<p>You are visitor number</p><div class="ctr" id="ctr">000004</div>
+<p id="ctr-note">Three of the previous visitors were the Monsignor.</p>
+<p>Best viewed at the right hand of the Monsignor, in Netscape Navigator.</p>
+<p>&copy; The Beric Foundation for the Advancement of Beric. Site written, designed and reviewed (five stars) by Monsignor Beric.</p>
+<p>A work of parody. Any resemblance to real monsignors is a miracle, pending review.</p>
+</div></footer>
+
+<script>
+{
+const B=["May your Wi-Fi be strong and your pews be cushioned.","May your parking be close and your homilies short (except mine).","Go forth. Your leftovers shall reheat evenly.","Blessed are the snackers, for they shall find the good crackers at the back of the pantry.","May no one ever ask you to sing the descant.","May your socks match on Sundays and, by grace, on Tuesdays.","Thy printer shall recognize thee.","May your inbox reach zero and stay there, as it is in heaven.","Your cat shall forgive you. Eventually. Partially.","May every group project you join contain one competent stranger.","May your fitted sheet fold itself, as it was foretold.","Peace be with you. Not Fr. Plum. You.","May the stoplights turn green before thee like the parting of the Red Sea.","Thy phone shall be at 100% when it matters most. Unlike mine, which awaits Rome."];
+const out=document.getElementById('bless-out'),cnt=document.getElementById('bless-n');let n=0,last=-1;
+document.getElementById('bless-btn').addEventListener('click',()=>{let i;do{i=Math.floor(Math.random()*B.length)}while(i===last);last=i;n++;out.textContent=B[i];cnt.textContent=n===1?'1 blessing dispensed':n+' blessings dispensed'+(n>=7?'. The halo is getting warm.':'');out.classList.remove('pop');void out.offsetWidth;out.classList.add('pop')});
+const R={praise:"Excellent. The Monsignor has pre-approved your praise and asks that next time it be longer.",car:"Please park your vehicle within 25 feet of the rectory. That is the length of the halo's extension cord.",miracle:"Miracles are performed Tuesdays between 2 and 2:15 p.m., weather and Vatican permitting.",plum:"The Monsignor will see you immediately. Please bring a measuring tape. He has questions about a certain skullcap.",other:"Your petition has been placed in the queue. Current wait: 7 to 9 business centuries."};
+const f=document.getElementById('aud'),rep=document.getElementById('aud-reply');
+f.addEventListener('submit',e=>{e.preventDefault();const nm=f.nm.value.trim()||'Humble Petitioner';rep.innerHTML='';const b=document.createElement('b');b.textContent='Brother Fennimore replies:';const p=document.createElement('p');p.style.margin='0';p.textContent='Dear '+nm+', I read your petition aloud to the Monsignor, who was asleep. '+R[f.why.value];const s=document.createElement('p');s.style.cssText='margin:10px 0 0;font-size:14px;color:var(--soft)';s.textContent='(Nothing was sent anywhere. This is a parody.)';rep.append(b,p,s);rep.hidden=false;rep.scrollIntoView({block:'nearest'})});
+try{const k='beric-visits',v=(parseInt(localStorage.getItem(k)||'0',10)||0)+1;localStorage.setItem(k,String(v));document.getElementById('ctr').textContent=String(3+v).padStart(6,'0');if(v>1)document.getElementById('ctr-note').textContent='Three of the previous visitors were the Monsignor. '+(v-1)+(v===2?' was':' were')+' you. He has noticed.'}catch(e){}
+const BK=[
+{c:'#7b1d3f',g:'Collected Homilies, Vols. I to IX',t:'Thou Shalt Not Not',s:'From Vol. IV, Homily 212, "On Brevity." Delivered in hour six.',q:'I shall be brief. Brevity is, after all, a virtue, and I possess every virtue, so you may imagine how brief I am capable of being. Let us now turn to the first of my forty points.'},
+{c:'#1f4e6e',g:'Self-help',t:'The Purpose-Driven Thurible',s:'From Step 23 (of 12), "Conviction."',q:'If the smoke alarm has not gone off, you have not swung with conviction. Swing wider. Swing until the fire marshal knows your name. He knows mine. He says it often, and loudly, and with feeling.'},
+{c:'#6b4c0a',g:'Anthology',t:'Chicken Soup for the Sacristan',s:'From the Foreword, added in the second printing after many letters.',q:'Let us address the soup. There is no soup. There was never going to be soup. The soup, dear reader, was inside you all along, and I will be taking no further questions about it.'},
+{c:'#4a2a5c',g:'Audiobook, 31 hours',t:'Pews: A Love Story',s:'From Chapter 31, "Third Row, Left." Hour 27 of the audiobook; the author pauses here for applause for four minutes.',q:'She was oak. Solid oak, varnished in 1911, and she never once complained when I leaned. Her kneeler was padded and true. Never, in all our years together, did she ask me to kneel on hardwood like an animal in a gymnasium.'},
+{c:'#2b2b33',g:'Forthcoming',t:'Me, Rome, and the Phone Call That Is Surely Coming',s:'From Chapter 1, which is currently all of the chapters.',q:'The phone rang at 4:12 a.m. It was a wrong number. Yet in the stranger\'s voice, as he asked for someone named Darryl, I heard the unmistakable hand of Providence. Darryl, I am now certain, is a code.'}];
+const dlg=document.getElementById('bk'),ob=dlg.querySelector('.ob');let cur=0,opener=null;
+const set=(id,v)=>{document.getElementById(id).textContent=v};
+function show(i){cur=(i+BK.length)%BK.length;const b=BK[cur];ob.style.setProperty('--bc',b.c);set('bk-g',b.g);set('bk-t',b.t);set('bk-ct',b.t);set('bk-s',b.s);set('bk-q',b.q);set('bk-n',(cur+1)+' of '+BK.length);ob.classList.remove('anim');void ob.offsetWidth;ob.classList.add('anim')}
+function shut(){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}
+document.querySelectorAll('.book').forEach(el=>el.addEventListener('click',()=>{opener=el;show(+el.dataset.i);if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');document.getElementById('bk-x').focus()}));
+dlg.addEventListener('close',()=>{if(opener)opener.focus()});
+document.getElementById('bk-x').addEventListener('click',shut);
+document.getElementById('bk-p').addEventListener('click',()=>show(cur-1));
+document.getElementById('bk-nx').addEventListener('click',()=>show(cur+1));
+dlg.addEventListener('click',e=>{if(e.target===dlg)shut()});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);else if(e.key==='ArrowRight')show(cur+1)});
+const car=document.getElementById('car'),qp=document.getElementById('qprev'),qn=document.getElementById('qnext'),qpos=document.getElementById('qpos');
+const qs=car.children,QN=qs.length,smooth=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+const step=()=>qs.length>1?qs[1].offsetLeft-qs[0].offsetLeft:car.clientWidth;
+function upd(){const s=step(),first=Math.round(car.scrollLeft/s),vis=Math.max(1,Math.floor((car.clientWidth+20)/s)),last=Math.min(first+vis,QN);qpos.textContent=(vis>1?(first+1)+'–'+last:String(first+1))+' of '+QN;qp.disabled=car.scrollLeft<4;qn.disabled=car.scrollLeft+car.clientWidth>=car.scrollWidth-4}
+const go=d=>car.scrollBy({left:d*step(),behavior:smooth});
+qp.addEventListener('click',()=>go(-1));qn.addEventListener('click',()=>go(1));
+car.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}else if(e.key==='ArrowRight'){e.preventDefault();go(1)}});
+car.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});
+const qro=new ResizeObserver(upd);qro.observe(car);upd();
+}
+</script>
+</body>
+</html>

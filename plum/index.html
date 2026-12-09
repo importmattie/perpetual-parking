@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fr. Desmond Plum</title>
+<meta name="claude:search" content="A parody response website for Father Desmond Plum, an invented, calm and punctual parish priest replying to his rival Monsignor Beric's vanity site. It has a friendly portrait with a hover easter egg, a polite point-by-point corrections table, Mass times that end on time, a live comparison of how far along each priest's Mass would be, an FAQ, and a guestbook with suspicious entries. Styled as a tidy, minimal plum-and-lilac parish page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: serene, brief, unfailingly polite, and devastating by accident
+   IDEA: a neatly kept parish newsletter page: the anti-vanity site
+   PICTURE: a friendly self-portrait, holding a stopwatch; hovering does nothing (almost)
+   COLOUR and TYPE: plum fields, soft lilac, one orange accent; Newsreader heads, Source Sans body
+   LAYOUT: modest header, portrait band, corrections table, schedule, FAQ, guestbook, short footer */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151017);--ink:light-dark(#241a26,#f1e9f2);--soft:light-dark(#655869,#c5b7c9);--lil:light-dark(#f3ebf4,#221a25);--line:light-dark(#e6dbe8,#3a2d3e);--pl:light-dark(#5b2350,#e0a6d4);--acc:light-dark(#b85c12,#f0a35e);--P:#5b2350}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(30px,3.8vw,40px);color:var(--pl)}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.wrap{max-width:1080px;margin:0 auto}
+.lede{font-size:19px;color:var(--soft);max-width:62ch;margin:0 0 1.4em}
+a{color:var(--pl)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,.pic:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+html{scroll-padding-top:20px}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;font-weight:600;color:var(--soft)}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--line);padding:14px max(5vw,16px)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between}
+.top b{font:600 22px "Newsreader",serif;color:var(--pl)}
+.top ul{display:flex;flex-wrap:wrap;gap:0 20px;list-style:none;margin:0;padding:0}
+.top a{text-decoration:none;color:var(--ink);display:inline-block;padding:8px 0}.top a:hover{color:var(--pl)}
+</style>
+<nav class="top"><div class="wrap"><b>Fr. Desmond Plum</b>
+<ul><li><a href="#response">A brief response</a></li><li><a href="#times">Mass times</a></li><li><a href="#faq">Questions</a></li><li><a href="#guestbook">Guestbook</a></li></ul></div></nav>
+
+<style>
+.hero{background:var(--P);color:#f6eef5}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);color:#fff}
+.hero p{max-width:52ch;margin:0 0 14px;color:#ecdcea;font-size:18px}
+.hero .sign{font:italic 500 22px "Newsreader",serif;color:#fff}
+.pic{margin:0;text-align:center;cursor:default;outline:none}
+.pic svg{width:min(100%,340px);height:auto;display:block;margin:0 auto}
+.pic figcaption{font-size:15px;color:#d9c4d6;margin-top:10px;min-height:1.6em}
+.hn{opacity:0}.pic.blip .hn{animation:blip .35s steps(1)}@keyframes blip{0%{opacity:1}100%{opacity:0}}
+.clock{margin-top:22px;background:#ffffff14;border:1px solid #ffffff2e;border-radius:14px;padding:14px 18px;max-width:520px}
+.clock b{color:#fff;font-weight:600}.clock .row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.4em;gap:10px;align-items:center;margin-top:8px;font-size:15px}
+.meter{height:8px;border-radius:9px;background:#ffffff26;overflow:hidden}.meter i{display:block;height:100%;width:0;background:#f0a35e;border-radius:9px}
+.clock .pct{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.clock small{display:block;margin-top:8px;color:#d9c4d6;font-size:14px}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}.pic{order:-1}}
+</style>
+<header class="hero band"><div class="wrap hgrid">
+<div>
+<h1>Hello. I'm Fr. Plum.</h1>
+<p>I am the parish priest at Our Lady of Perpetual Parking. I say Mass, visit the homebound, run the food pantry and, as of last month, fix the dishwasher in the parish hall.</p>
+<p>I have recently been made aware of <a href="../beric/" style="color:#fff">a website</a>. I did not want to make one of these. A few parishioners asked me to set some things straight, so I have, briefly.</p>
+<p class="sign">Peace, and thank you for your time. D.P.</p>
+<div class="clock" aria-live="off"><b>You have been on this page for <span id="el">0:00</span>.</b>
+<div class="row"><span>My Mass</span><span class="meter"><i id="m1"></i></span><span class="pct" id="p1">0%</span></div>
+<div class="row"><span>The Monsignor's</span><span class="meter"><i id="m2"></i></span><span class="pct" id="p2">0%</span></div>
+<small id="where">The Monsignor would currently be in: the entrance procession.</small></div>
+</div>
+<figure class="pic" id="pic" tabindex="0"><svg viewBox="0 0 240 240" role="img" aria-label="Friendly portrait of Father Plum: a long narrow face, neat dark hair with a side part, gentle eyebrows, a curly handlebar mustache and a small smile, holding up a stopwatch">
+<defs><clipPath id="c"><circle cx="120" cy="120" r="108"/></clipPath></defs>
+<circle cx="120" cy="120" r="108" fill="#7a3a6e"/>
+<g clip-path="url(#c)">
+<circle cx="120" cy="70" r="90" fill="#8f4a82" opacity=".6"/>
+<path d="M24 240C34 200 72 180 120 176 168 180 206 200 216 240Z" fill="#18121a"/>
+<rect x="104" y="148" width="32" height="34" fill="#e2b998"/>
+<path d="M98 170Q120 184 142 170V182H98Z" fill="#0d0d0d"/><rect x="113" y="172" width="14" height="9" rx="2" fill="#fff"/>
+<ellipse cx="80" cy="114" rx="8" ry="12" fill="#e2b998"/><ellipse cx="160" cy="114" rx="8" ry="12" fill="#e2b998"/>
+<ellipse cx="120" cy="110" rx="40" ry="53" fill="#efcfb0"/>
+<path class="hn" d="M90 72Q80 56 84 42Q92 58 102 66Z" fill="#8a0d14"/>
+<path d="M80 96Q82 56 120 54Q158 56 160 96Q152 72 130 68Q106 64 94 76Q86 84 80 96Z" fill="#2b2026"/>
+<path d="M94 97q10-6 20-1M126 96q10-5 20 1" stroke="#2b2026" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="106" cy="112" r="3.3" fill="#1a1014"/><circle cx="134" cy="112" r="3.3" fill="#1a1014"/>
+<path d="M99 118q7 3 14 0M127 118q7 3 14 0" stroke="#c99a7c" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M121 112L113 136Q118 139 125 135" stroke="#b98a68" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 143C108 137 96 139 90 145C84 151 75 150 75 143C75 136 84 135 86 141M122 143C132 137 144 139 150 145C156 151 165 150 165 143C165 136 156 135 154 141" stroke="#2b2026" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M107 153q13 9 26 0" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<circle cx="178" cy="204" r="13" fill="#efcfb0"/>
+<rect x="181" y="152" width="7" height="7" rx="1.5" fill="#9a95a0"/>
+<circle cx="184" cy="176" r="17" fill="#f4f2f6" stroke="#8a8590" stroke-width="3"/>
+<path d="M184 176V164M184 176L192 180" stroke="#5b2350" stroke-width="2.4" stroke-linecap="round"/><circle cx="184" cy="176" r="2" fill="#d9822b"/>
+</g>
+<circle cx="120" cy="120" r="108" fill="none" stroke="#e9d8ec" stroke-width="3"/>
+</svg>
+<figcaption id="cap">Hover over me, if you like. Nothing happens.</figcaption></figure>
+</div></header>
+
+<style>
+table{width:100%;border-collapse:collapse}
+th,td{padding:13px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{font:600 18px "Newsreader",serif;color:var(--pl);border-bottom:2px solid var(--pl)}
+td:first-child{font-weight:600;width:24%}td:nth-child(2){color:var(--soft);width:24%}
+</style>
+<section id="response" class="band"><div class="wrap">
+<h2>A brief response</h2>
+<p class="lede">The Monsignor's comparison of the two of us was prepared, he notes, objectively. I am sure he meant well. A few small corrections follow.</p>
+<table class="stack"><thead><tr><th>Topic</th><th>The other website says</th><th>What actually happened</th></tr></thead><tbody>
+<tr><td>My skullcap</td><td>6.3 in. "Suspicious."</td><td>It was a knit beanie. It was February. I stopped wearing it after the Monsignor began measuring it during the Creed.</td></tr>
+<tr><td>Homily length</td><td>14 minutes. "Lazy."</td><td>Usually eight. The fourteen was the Easter Vigil, and I apologized afterward.</td></tr>
+<tr><td>Parishioners awake</td><td>All of them. "Over-caffeinated."</td><td>There is coffee, in the hall, after Mass. Everyone is welcome, including the Monsignor. He takes four.</td></tr>
+<tr><td>Miracles</td><td>Zero. "Coward."</td><td>Correct. I would consider it a miracle if the 10:30 ended before lunch.</td></tr>
+<tr><td>Halo</td><td>None.</td><td>Correct. I use the overhead lights, which the parish already pays for. Twice this year, due to the breaker.</td></tr>
+<tr><td>Thurible radius</td><td>2 ft (regulation).</td><td>Yes.</td></tr>
+<tr><td>"Declined to comment"</td><td>"A concession."</td><td>I was not asked.</td></tr>
+<tr><td>My portrait</td><td>Turns red when you hover over it.</td><td>I have been told about this. I am not going to look.</td></tr>
+</tbody></table></div></section>
+
+<style>
+#times{background:var(--lil)}
+.sched{list-style:none;margin:0;padding:0;max-width:760px}
+.sched li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.sched time{font:600 26px/1.1 "Newsreader",serif;color:var(--pl);white-space:nowrap}
+.sched time .d{display:block;font:600 14px/1.2 "Source Sans 3",sans-serif;color:var(--soft);margin-bottom:4px}
+.sched b{font-weight:600}.sched p{margin:2px 0 0;color:var(--soft)}
+.done{list-style:none;padding:0;margin:32px 0 0;max-width:760px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.done>li{background:var(--bg);border-radius:14px;padding:18px 20px 8px;border:1px solid var(--line)}
+.done h3{font-size:20px;color:var(--pl);display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding-bottom:10px;border-bottom:2px solid var(--pl)}
+.done h3 span{font:600 14px "Source Sans 3",sans-serif;color:var(--soft);white-space:nowrap}
+.ck{list-style:none;margin:0;padding:0}
+.ck li{position:relative;padding:9px 0 9px 32px;line-height:1.35;font-size:16px}
+.ck li+li{border-top:1px solid var(--line)}
+.ck li::before{content:"";position:absolute;left:0;top:9px;width:20px;height:20px;border-radius:5px;border:2px solid var(--pl)}
+.ck.yes li::before{background:var(--pl)}
+.ck.yes li::after{content:"";position:absolute;left:7px;top:12px;width:6px;height:11px;border:solid var(--bg);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.ck.no li{color:var(--soft)}.ck.no li::before{border-color:var(--soft);opacity:.7}
+@media(max-width:520px){.sched li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section id="times" class="band"><div class="wrap">
+<h2>Mass times</h2>
+<p class="lede">All Masses start and end at the times shown. I check.</p>
+<ul class="sched">
+<li><time><span class="d">Saturday</span>5:00 pm</time><div><b>Vigil Mass, with me</b><p>Ends at 5:45 pm.</p></div></li>
+<li><time><span class="d">Sunday</span>9:00 am</time><div><b>Sunday Mass, with me</b><p>Ends at 9:45 am. Coffee and donuts in the hall.</p></div></li>
+<li><time><span class="d">Sunday</span>10:30 am</time><div><b>Sunday Mass, with Monsignor Beric</b><p>Ends at 2:20 pm. Please bring a snack, and a cushion.</p></div></li>
+<li><time><span class="d">Weekdays</span>7:30 am</time><div><b>Daily Mass</b><p>Ends at 8:00 am. You will be on time for work.</p></div></li>
+<li><time><span class="d">Saturday</span>3:30 pm</time><div><b>Confession</b><p>Brief, kind, and with no follow-up homily.</p></div></li>
+</ul>
+<ul class="done">
+<li><h3>Things I did this year <span>5 of 5</span></h3><ul class="ck yes"><li>Visited homebound parishioners on Tuesdays</li><li>Kept the food pantry open through the winter</li><li>Fixed the parish hall dishwasher</li><li>Returned the gymnastics mats to the school, on someone's behalf</li><li>Bought padded kneelers for the gym, just in case</li></ul></li>
+<li><h3>Things I did not do this year <span>0 of 5</span></h3><ul class="ck no"><li>Install a halo</li><li>Submit any miracles</li><li>Play all three kings, or the camel</li><li>Call the Vatican switchboard</li><li>Make a website about anyone</li></ul></li>
+</ul>
+</div></section>
+
+<style>
+details{border-bottom:1px solid var(--line);max-width:760px}
+summary{cursor:pointer;padding:16px 0;font:600 21px "Newsreader",serif;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--pl);font-size:24px;line-height:1}
+details[open] summary::after{content:"\2013"}
+details p{margin:0 0 16px;color:var(--soft);max-width:62ch}
+</style>
+<section id="faq" class="band"><div class="wrap">
+<h2>Questions people have asked me</h2>
+<details><summary>Are you a demon?</summary><p>No.</p></details>
+<details><summary>Do you and the Monsignor get along?</summary><p>He is my brother in Christ. He is also, as I write this, parked in my spot.</p></details>
+<details><summary>Isn't this website about him?</summary><p>This page is about me, and about Mass times. I have mentioned him only where necessary.</p></details>
+<details><summary>Why is your website so short?</summary><p>Out of respect for your time. You could have read all of it during the Monsignor's Second Entrance.</p></details>
+<details><summary>Is the mustache real?</summary><p>Yes. That part of the drawing was accurate, and I thank him for it.</p></details>
+<details><summary>Does the Monsignor know about this page?</summary><p>He has visited it forty-one times. He has also signed the guestbook, under several names.</p></details>
+</div></section>
+
+<style>
+#guestbook{background:var(--lil)}
+.gb{display:grid;gap:14px;max-width:760px}
+.ge{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.ge p{margin:0}.ge .who{color:var(--soft);font-size:15px;margin-top:4px}
+.ge .re{margin-top:10px;padding-left:12px;border-left:3px solid var(--acc);font-size:16px}
+.ge .re b{color:var(--acc);font-weight:600}
+form{display:grid;gap:12px;max-width:760px;margin-top:26px}
+label{font-weight:600;display:grid;gap:6px}
+input,textarea{font:16px "Source Sans 3",sans-serif;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+textarea{min-height:90px;resize:vertical}
+form button{justify-self:start;font:600 17px "Source Sans 3",sans-serif;min-height:44px;padding:10px 22px;border-radius:999px;border:0;background:var(--P);color:#fff;cursor:pointer}
+.fine{font-size:14px;color:var(--soft);margin:0}
+</style>
+<section id="guestbook" class="band"><div class="wrap">
+<h2>Guestbook</h2>
+<p class="lede">Thank you for visiting. I read every entry and reply when I can.</p>
+<div class="gb" id="gb">
+<div class="ge"><p>Lovely page. Very brief. Perhaps too brief?</p><p class="who">M.B.</p><p class="re"><b>Fr. Plum:</b> Thank you, M.B.</p></div>
+<div class="ge"><p>Measured your skullcap from the photo. 6.3 inches. CONFIRMED.</p><p class="who">A Concerned Monsignor</p><p class="re"><b>Fr. Plum:</b> There is no skullcap in this photo.</p></div>
+<div class="ge"><p>Your font is smaller than his. Just an observation.</p><p class="who">Anonymous</p><p class="re"><b>Fr. Plum:</b> Hello again, Monsignor.</p></div>
+<div class="ge"><p>Thank you for the kneelers. My knees and I are grateful.</p><p class="who">A parishioner, folding chair 112</p><p class="re"><b>Fr. Plum:</b> You're welcome. I'm sorry about 2022.</p></div>
+<div class="ge"><p>Do you need a halo? I know a guy. The guy is me. I have a spare.</p><p class="who">Brother F. (on instruction)</p><p class="re"><b>Fr. Plum:</b> I'm all right, Brother. Get some rest.</p></div>
+</div>
+<form id="gform">
+<label for="gn">Your name<input id="gn" name="gn" autocomplete="name" placeholder="Your name (not M.B.)"></label>
+<label for="gm">Your message<textarea id="gm" name="gm" placeholder="Something kind, ideally brief." required></textarea></label>
+<button type="submit">Sign the guestbook</button>
+<p class="fine">Entries appear only on your screen. Nothing is sent anywhere; this is a parody.</p>
+</form>
+</div></section>
+
+<style>
+.foot{text-align:center;color:var(--soft);font-size:15px;border-top:1px solid var(--line)}.foot p{margin:4px 0}
+</style>
+<footer class="foot band"><div class="wrap">
+<p>Fr. Desmond Plum &middot; Our Lady of Perpetual Parking &middot; Office hours: whenever the door is open</p>
+<p>Not affiliated with the Beric Foundation for the Advancement of Beric.</p>
+<p>A work of parody. Fr. Plum, Monsignor Beric and the parish are invented. The coffee is real.</p>
+</div></footer>
+
+<script>
+{
+const t0=Date.now(),PL=45*60,BR=230*60;
+const parts=[[3,'the entrance procession'],[12,'the Second Entrance, the one with just him'],[18,'the extended penitential act'],[26,'the Gloria, approaching the third key change'],[38,'the readings'],[60,'the Third Reading, from his own book'],[64,'the Gospel'],[109,'Part I of the homily, the section on lighting'],[112,'the Creed'],[142,'Part II of the homily, clarifying the Creed'],[149,'the second and third collections'],[164,'the Eucharist'],[174,'the announcements, with reviews'],[202,'Part III of the homily'],[207,'the final blessing (please duck)'],[211,'the encore blessing'],[230,'the receiving line']];
+const el=document.getElementById('el'),m1=document.getElementById('m1'),m2=document.getElementById('m2'),p1=document.getElementById('p1'),p2=document.getElementById('p2'),wh=document.getElementById('where');
+const pct=(s,tot)=>Math.min(100,s/tot*100);
+const fmt=p=>p>=100?'done':(p<10?p.toFixed(1):Math.round(p))+'%';
+function tick(){const s=Math.floor((Date.now()-t0)/1000),mm=Math.floor(s/60);el.textContent=mm+':'+String(s%60).padStart(2,'0');const a=pct(s,PL),b=pct(s,BR);m1.style.width=a+'%';m2.style.width=b+'%';p1.textContent=fmt(a);p2.textContent=fmt(b);const min=s/60;const cur=parts.find(x=>min<x[0]);wh.textContent=cur?(a>=100?'My Mass would be over. You would be having coffee. The Monsignor would currently be in: ':'The Monsignor would currently be in: ')+cur[1]+'.':'Both Masses would be over. Thank you for staying.'}
+tick();setInterval(tick,1000);
+const pic=document.getElementById('pic'),cap=document.getElementById('cap');let hov=0;
+const look=()=>{hov++;if(hov===7){pic.classList.remove('blip');void pic.offsetWidth;pic.classList.add('blip');cap.textContent='That was a glare from the window.'}else if(hov>7){cap.textContent='See? Nothing. You can stop now.'}else{cap.textContent=hov===1?'See? Nothing. Thank you for checking.':'Still nothing. ('+hov+')'}};
+pic.addEventListener('mouseenter',look);pic.addEventListener('focus',look);
+const gf=document.getElementById('gform'),gb=document.getElementById('gb');
+const replies=['Thank you. That was very kind.','Thank you for visiting. Mass is at 9:00.','Noted, with gratitude.','Peace be with you.','Thank you. Please tell the Monsignor his car is in my spot again.'];
+gf.addEventListener('submit',e=>{e.preventDefault();const n=gf.gn.value.trim()||'A visitor',m=gf.gm.value.trim();if(!m)return;const d=document.createElement('div');d.className='ge';const p=document.createElement('p');p.textContent=m;const w=document.createElement('p');w.className='who';w.textContent=n;const r=document.createElement('p');r.className='re';const b=document.createElement('b');b.textContent='Fr. Plum: ';const isMB=/^(m\.?\s?b\.?|beric|monsignor)/i.test(n);r.append(b,document.createTextNode(isMB?'Hello again, Monsignor.':replies[Math.floor(Math.random()*replies.length)]));d.append(p,w,r);gb.append(d);gf.reset();d.scrollIntoView({block:'nearest'})});
+}
+</script>
+</body>
+</html>
